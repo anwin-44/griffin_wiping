@@ -1,0 +1,2 @@
+strategy,waypoints,solved,coverage_pct,path_length_m,exec_time_s
+mirror_spiral,79,74,100.0,2.37,15.8
